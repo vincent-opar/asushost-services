@@ -56,6 +56,11 @@
   .ind b{display:block;color:var(--navy);font-size:.95rem}
   .ind span{font-size:.82rem;color:var(--mut)}
 
+  /* a-z directory */
+  .dirlinks{display:flex;flex-wrap:wrap;gap:9px}
+  .dirlinks a{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:.85rem;color:var(--navy);font-weight:500;transition:all .15s}
+  .dirlinks a:hover{border-color:var(--sky);color:var(--blue);box-shadow:0 4px 12px rgba(11,31,58,.08)}
+
   /* cta */
   .cta{margin:64px 0;background:linear-gradient(135deg,var(--navy),#16457f);border-radius:18px;color:#fff;padding:48px 40px;text-align:center}
   .cta h2{color:#fff;margin-bottom:10px}
@@ -191,6 +196,15 @@
         <li>99.9% uptime commitment</li>
       </ul>
     </div>
+    <div class="card">
+      <h3>Free Website Migration</h3>
+      <p>Moving from another host? Our engineers transfer your files, databases, WordPress install and email accounts at no cost — with planned, near-zero downtime.</p>
+      <ul>
+        <li>Files, databases &amp; email moved for you</li>
+        <li>Planned cutover — visitors never notice</li>
+        <li>Free with every hosting plan</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -288,12 +302,21 @@
       </ul>
     </div>
     <div class="card">
+      <h3>Enterprise Email</h3>
+      <p>Email built for larger organisations — more storage, admin controls, shared mailboxes and compliance-friendly retention for teams and departments.</p>
+      <ul>
+        <li>High-volume mailboxes &amp; shared inboxes</li>
+        <li>Admin console &amp; policy controls</li>
+        <li>Scales with your organisation</li>
+      </ul>
+    </div>
+    <div class="card">
       <h3>Google Workspace</h3>
       <p>Gmail on your domain plus Drive, Meet, Docs, Sheets and Forms — the full Google productivity suite, set up and billed locally by Asushost.</p>
       <ul>
         <li>Full setup: MX records, verification, migration</li>
         <li>Local billing in KSh — M-Pesa accepted</li>
-        <li>Enterprise email tiers for larger organisations</li>
+        <li>Gmail, Drive, Meet, Docs, Sheets &amp; Forms</li>
       </ul>
     </div>
   </div>
@@ -323,12 +346,30 @@
       </ul>
     </div>
     <div class="card">
+      <h3>Website &amp; Server Security</h3>
+      <p>Hardening and ongoing protection for your site and server — WAF rules, DDoS mitigation, brute-force defense, and configuration reviews.</p>
+      <ul>
+        <li>Website security audits &amp; hardening</li>
+        <li>Server security configuration &amp; lockdown</li>
+        <li>DDoS protection &amp; CageFS isolation</li>
+      </ul>
+    </div>
+    <div class="card">
       <h3>CodeGuard &amp; Acronis Backup</h3>
       <p>Automatic website backups with one-click restore (CodeGuard, JetBackup) and enterprise cyber protection with Acronis for servers and endpoints.</p>
       <ul>
         <li>Free daily backups on all hosting</li>
         <li>JetBackup self-serve restores</li>
         <li>Acronis disaster recovery for enterprises</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Backup &amp; Recovery</h3>
+      <p>Managed backup and recovery service — we design the backup schedule, store copies safely, and restore for you when something goes wrong.</p>
+      <ul>
+        <li>Scheduled file &amp; database backups</li>
+        <li>Off-server backup storage</li>
+        <li>Assisted restores on request</li>
       </ul>
     </div>
   </div>
@@ -346,6 +387,24 @@
         <li>Laravel/PHP, APIs &amp; integrations</li>
         <li>Requirement workshops &amp; documentation</li>
         <li>Hosted and maintained on our infrastructure</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Business Automation</h3>
+      <p>Automate the repetitive work — invoicing, follow-ups, inventory updates, reporting and approvals — with systems wired into your existing tools.</p>
+      <ul>
+        <li>Workflow &amp; process automation</li>
+        <li>System-to-system integrations</li>
+        <li>Automated reports &amp; notifications</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>Professional web development beyond templates — custom functionality, portals, dashboards and integrations built to spec.</p>
+      <ul>
+        <li>Client portals &amp; dashboards</li>
+        <li>Custom features &amp; integrations</li>
+        <li>Performance &amp; accessibility built-in</li>
       </ul>
     </div>
     <div class="card">
@@ -384,13 +443,48 @@
         <li>Free AI website builder on all plans</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<!-- ================= DESIGN & MARKETING ================= -->
+<section class="cat" id="design">
+  <div class="cat-head"><span class="cat-num">08</span><h2>Design &amp; Digital Marketing</h2></div>
+  <p class="cat-sub">Look professional, then get found — brand identity, UI/UX and traffic that converts.</p>
+  <div class="grid">
     <div class="card">
-      <h3>Design &amp; Digital Marketing</h3>
-      <p>Logo design, graphic design and UI/UX — then SEO, Google Ads and social media marketing to bring the traffic.</p>
+      <h3>Logo &amp; Graphic Design</h3>
+      <p>Brand identity that looks established from day one — logos, business cards, letterheads, social media kits and marketing graphics.</p>
       <ul>
-        <li>Brand identity: logos &amp; graphics</li>
-        <li>SEO services &amp; Google Ads management</li>
+        <li>Custom logo design &amp; brand kits</li>
+        <li>Print &amp; digital marketing graphics</li>
+        <li>Social media creative packs</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>UI/UX Design</h3>
+      <p>Interfaces designed around your users — wireframes, prototypes and polished screens for websites, portals and mobile apps.</p>
+      <ul>
+        <li>Wireframes &amp; clickable prototypes</li>
+        <li>Web &amp; mobile app UI design</li>
+        <li>Conversion-focused layouts</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>SEO Services</h3>
+      <p>Rank higher on Google Kenya — keyword research, on-page optimisation, technical SEO and local search for Nairobi, Thika and beyond.</p>
+      <ul>
+        <li>Technical &amp; on-page SEO</li>
+        <li>Local SEO &amp; Google Business</li>
+        <li>Monthly reporting &amp; tracking</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Google Ads &amp; Social Media</h3>
+      <p>Paid campaigns that pay for themselves — Google Ads management plus social media marketing across Facebook, Instagram and more.</p>
+      <ul>
+        <li>Google Ads setup &amp; management</li>
         <li>Social media marketing campaigns</li>
+        <li>Conversion tracking &amp; optimisation</li>
       </ul>
     </div>
   </div>
@@ -398,7 +492,7 @@
 
 <!-- ================= IT SERVICES ================= -->
 <section class="cat" id="it">
-  <div class="cat-head"><span class="cat-num">08</span><h2>IT &amp; Server Services</h2></div>
+  <div class="cat-head"><span class="cat-num">09</span><h2>IT &amp; Server Services</h2></div>
   <p class="cat-sub">The engineering team behind our own 22-server fleet — available for yours.</p>
   <div class="grid">
     <div class="card">
@@ -440,9 +534,35 @@
   </div>
 </section>
 
+<!-- ================= PARTNERS ================= -->
+<section class="cat" id="partners">
+  <div class="cat-head"><span class="cat-num">10</span><h2>Partners &amp; Enterprise</h2></div>
+  <p class="cat-sub">Work with Asushost beyond hosting — earn as an affiliate or put serious infrastructure behind your organisation.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Affiliate Program</h3>
+      <p>Refer customers to Asushost and earn commission on every hosting signup — with tracking links, banners and reliable payouts.</p>
+      <ul>
+        <li>Commission on every referral</li>
+        <li>Ready-made banners &amp; tracking links</li>
+        <li>Open to bloggers, agencies &amp; freelancers</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Enterprise &amp; Corporate Solutions</h3>
+      <p>Multi-site hosting, managed infrastructure and SLA-backed uptime for larger organisations — with corporate invoicing and a dedicated point of contact.</p>
+      <ul>
+        <li>SLA-backed 99.9% uptime</li>
+        <li>Managed onboarding &amp; migration</li>
+        <li>Corporate billing — invoices &amp; bank transfer</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <!-- ================= INDUSTRIES ================= -->
 <section class="cat" id="industries">
-  <div class="cat-head"><span class="cat-num">09</span><h2>Solutions by Industry</h2></div>
+  <div class="cat-head"><span class="cat-num">11</span><h2>Solutions by Industry</h2></div>
   <p class="cat-sub">Pre-packaged stacks for the organisations we serve most — the right domain, hosting, email and integrations, first time.</p>
   <div class="industries">
     <div class="ind"><b>Schools &amp; Education</b><span>.ac.ke domains, Moodle hosting, school websites &amp; branded email</span></div>
@@ -453,6 +573,72 @@
     <div class="ind"><b>Agribusiness</b><span>Farm &amp; co-op systems with M-Pesa collection</span></div>
     <div class="ind"><b>Logistics &amp; Transport</b><span>Quote systems, tracking pages &amp; fleet portals</span></div>
     <div class="ind"><b>Churches</b><span>Websites, streaming support &amp; member communication</span></div>
+  </div>
+</section>
+
+<!-- ================= A-Z DIRECTORY ================= -->
+<section class="cat" id="directory">
+  <div class="cat-head"><span class="cat-num">12</span><h2>Complete Service Directory</h2></div>
+  <p class="cat-sub">Every Asushost service, A to Z — each links to its full page on asushost.co.ke.</p>
+  <div class="dirlinks">
+    <a href="https://asushost.co.ke/acronis-cyber-backup/">Acronis Cyber Backup</a>
+    <a href="https://asushost.co.ke/affiliates/">Affiliate Program</a>
+    <a href="https://asushost.co.ke/alpha-reseller-hosting/">Alpha Reseller Hosting</a>
+    <a href="https://asushost.co.ke/android-development/">Android App Development</a>
+    <a href="https://asushost.co.ke/backup-and-recovery/">Backup &amp; Recovery</a>
+    <a href="https://asushost.co.ke/business-automation/">Business Automation</a>
+    <a href="https://asushost.co.ke/business-email/">Business Email</a>
+    <a href="https://asushost.co.ke/cloud-hosting/">Cloud Hosting</a>
+    <a href="https://asushost.co.ke/codeguard-backup/">CodeGuard Backup</a>
+    <a href="https://asushost.co.ke/co-ke-domains/">.CO.KE Domains</a>
+    <a href="https://asushost.co.ke/crm-development/">CRM Development</a>
+    <a href="https://asushost.co.ke/custom-software-development/">Custom Software</a>
+    <a href="https://asushost.co.ke/dedicated-server/">Dedicated Servers</a>
+    <a href="https://asushost.co.ke/devops-services/">DevOps Services</a>
+    <a href="https://asushost.co.ke/docker-services/">Docker Services</a>
+    <a href="https://asushost.co.ke/domain-promos/">Domain Promos</a>
+    <a href="https://asushost.co.ke/domain-registration/">Domain Registration</a>
+    <a href="https://asushost.co.ke/domain-renewal/">Domain Renewal</a>
+    <a href="https://asushost.co.ke/ecommerce-hosting/">E-commerce Hosting</a>
+    <a href="https://asushost.co.ke/enterprises-email/">Enterprise Email</a>
+    <a href="https://asushost.co.ke/erp-development/">ERP Development</a>
+    <a href="https://asushost.co.ke/flutter-app-development/">Flutter App Development</a>
+    <a href="https://asushost.co.ke/free-website-migration/">Free Website Migration</a>
+    <a href="https://asushost.co.ke/google-ads/">Google Ads</a>
+    <a href="https://asushost.co.ke/google-workspace/">Google Workspace</a>
+    <a href="https://asushost.co.ke/graphic-design/">Graphic Design</a>
+    <a href="https://asushost.co.ke/ios-development/">iOS App Development</a>
+    <a href="https://asushost.co.ke/it-consulting/">IT Consulting</a>
+    <a href="https://asushost.co.ke/it-support/">IT Support</a>
+    <a href="https://asushost.co.ke/logo-design/">Logo Design</a>
+    <a href="https://asushost.co.ke/malware-removal/">Malware Removal</a>
+    <a href="https://asushost.co.ke/master-reseller/">Master Reseller Hosting</a>
+    <a href="https://asushost.co.ke/moodle-hosting/">Moodle Hosting</a>
+    <a href="https://asushost.co.ke/mpesa-services/">M-Pesa Services</a>
+    <a href="https://asushost.co.ke/network-setup/">Network Setup</a>
+    <a href="https://asushost.co.ke/payment-gateway-integration/">Payment Gateway Integration</a>
+    <a href="https://asushost.co.ke/pos-systems/">POS Systems</a>
+    <a href="https://asushost.co.ke/reseller-hosting/">Reseller Hosting</a>
+    <a href="https://asushost.co.ke/seo-services/">SEO Services</a>
+    <a href="https://asushost.co.ke/server-management/">Server Management</a>
+    <a href="https://asushost.co.ke/server-monitoring/">Server Monitoring</a>
+    <a href="https://asushost.co.ke/server-security/">Server Security</a>
+    <a href="https://asushost.co.ke/sitelock-malware/">SiteLock Malware</a>
+    <a href="https://asushost.co.ke/social-media-marketing/">Social Media Marketing</a>
+    <a href="https://asushost.co.ke/ssl-certificate/">SSL Certificates</a>
+    <a href="https://asushost.co.ke/titan-business-email/">Titan Business Email</a>
+    <a href="https://asushost.co.ke/transfer-domain/">Transfer Domain</a>
+    <a href="https://asushost.co.ke/ui-ux-design/">UI/UX Design</a>
+    <a href="https://asushost.co.ke/value-hosting/">Value Hosting</a>
+    <a href="https://asushost.co.ke/vps-hosting/">VPS Servers</a>
+    <a href="https://asushost.co.ke/web-development/">Web Development</a>
+    <a href="https://asushost.co.ke/web-hosting/">Web Hosting</a>
+    <a href="https://asushost.co.ke/website-design/">Website Design</a>
+    <a href="https://asushost.co.ke/website-in-a-day/">Website in a Day</a>
+    <a href="https://asushost.co.ke/website-security/">Website Security</a>
+    <a href="https://asushost.co.ke/whmcs-services/">WHMCS Services</a>
+    <a href="https://asushost.co.ke/windows-vps-hosting/">Windows VPS</a>
+    <a href="https://asushost.co.ke/wordpress-hosting/">WordPress Hosting</a>
   </div>
 </section>
 
