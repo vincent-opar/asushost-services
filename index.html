@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services — Asushost | Web Hosting, Domains, Servers & IT Solutions in Kenya</title>
+<meta name="description" content="Every Asushost service in one place: NVMe web hosting, WordPress hosting, reseller hosting, VPS & dedicated servers, domains, business email, security, M-Pesa integration, custom software and IT services — Kenyan-owned, 24/7 local support.">
+<style>
+  :root{
+    --navy:#0b1f3a; --navy2:#12294d; --blue:#1565d8; --sky:#38bdf8;
+    --ink:#0f172a; --mut:#5b6b82; --bg:#f6f9fd; --card:#ffffff;
+    --line:#e2e9f2; --accent:#0ea5a5; --gold:#f5a623;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  a{color:var(--blue);text-decoration:none}
+
+  /* hero */
+  header.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 55%,#173a6b 100%);color:#fff;padding:74px 0 64px;position:relative;overflow:hidden}
+  header.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.25),transparent 70%)}
+  .kicker{color:var(--sky);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+  h1{font-size:clamp(2rem,4.5vw,3.1rem);line-height:1.15;margin:12px 0 16px}
+  .hero p{max-width:760px;color:#c8d8ee;font-size:1.08rem}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;position:relative;z-index:1}
+  .badge{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 16px;font-size:.85rem;color:#dbe9fb}
+
+  /* stats */
+  .stats{background:#fff;border-bottom:1px solid var(--line)}
+  .stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;padding:26px 22px}
+  .stat{text-align:center}
+  .stat b{display:block;font-size:1.5rem;color:var(--navy)}
+  .stat span{font-size:.82rem;color:var(--mut)}
+
+  /* sections */
+  section.cat{padding:56px 0 8px}
+  .cat-head{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+  .cat-num{font-size:.8rem;font-weight:700;color:#fff;background:var(--blue);border-radius:8px;padding:3px 10px}
+  h2{font-size:1.55rem;color:var(--navy)}
+  .cat-sub{color:var(--mut);margin-bottom:26px;max-width:780px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 22px;transition:box-shadow .18s,transform .18s}
+  .card:hover{box-shadow:0 10px 28px rgba(11,31,58,.09);transform:translateY(-2px)}
+  .card h3{font-size:1.06rem;color:var(--navy);margin-bottom:8px}
+  .card p{font-size:.92rem;color:var(--mut)}
+  .card ul{list-style:none;margin-top:12px}
+  .card li{font-size:.87rem;color:#33465f;padding:4px 0 4px 20px;position:relative}
+  .card li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+  .price{display:inline-block;margin-top:12px;font-size:.82rem;font-weight:600;color:var(--accent);background:#e7f8f8;border-radius:6px;padding:3px 10px}
+  .tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--gold);border-radius:5px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+
+  /* industries */
+  .industries{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+  .ind{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--sky);border-radius:10px;padding:16px 18px}
+  .ind b{display:block;color:var(--navy);font-size:.95rem}
+  .ind span{font-size:.82rem;color:var(--mut)}
+
+  /* cta */
+  .cta{margin:64px 0;background:linear-gradient(135deg,var(--navy),#16457f);border-radius:18px;color:#fff;padding:48px 40px;text-align:center}
+  .cta h2{color:#fff;margin-bottom:10px}
+  .cta p{color:#c8d8ee;max-width:640px;margin:0 auto 26px}
+  .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .btn{display:inline-block;padding:13px 28px;border-radius:9px;font-weight:600;font-size:.95rem}
+  .btn-p{background:var(--sky);color:var(--navy)}
+  .btn-s{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+
+  footer{padding:34px 0 46px;color:var(--mut);font-size:.84rem;text-align:center;border-top:1px solid var(--line);margin-top:20px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">Asushost Limited · Nairobi &amp; Thika, Kenya</span>
+    <h1>Every service your business needs to win online — under one roof.</h1>
+    <p>From a first domain name to dedicated infrastructure, custom software and M-Pesa integration — Asushost is Kenya's full-stack hosting and IT partner. NVMe speed, LiteSpeed servers, free SSL, daily backups and 24/7 local support come standard.</p>
+    <div class="badges">
+      <span class="badge">✓ Since 2016 — 100% Kenyan-owned</span>
+      <span class="badge">✓ 47,000+ customers served</span>
+      <span class="badge">✓ 22+ server fleet</span>
+      <span class="badge">✓ 99.9% uptime commitment</span>
+      <span class="badge">✓ 5.0★ Google · 69+ reviews</span>
+      <span class="badge">✓ M-Pesa, Visa, PayPal accepted</span>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>KSh 215/mo</b><span>Hosting from</span></div>
+    <div class="stat"><b>KSh 600/yr</b><span>.co.ke domains from</span></div>
+    <div class="stat"><b>22+</b><span>Active servers</span></div>
+    <div class="stat"><b>24/7</b><span>Local support</span></div>
+    <div class="stat"><b>30-day</b><span>Money-back guarantee</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+<!-- ================= DOMAINS ================= -->
+<section class="cat" id="domains">
+  <div class="cat-head"><span class="cat-num">01</span><h2>Domain Services</h2></div>
+  <p class="cat-sub">Claim, move and protect your name online — with Kenyan extensions handled by people who know KeNIC inside out.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Domain Registration</h3>
+      <p>Register .co.ke, .com, .or.ke, .ac.ke, .africa, .net, .org and hundreds of other extensions. Instant search, fair pricing and free DNS management on every domain.</p>
+      <ul>
+        <li>.co.ke specialists — fast KeNIC processing</li>
+        <li>Free .co.ke for the first year on annual hosting plans</li>
+        <li>Free DNS zone editor &amp; domain forwarding</li>
+      </ul>
+      <span class="price">.co.ke from KSh 600/yr</span>
+    </div>
+    <div class="card">
+      <h3>Domain Transfer</h3>
+      <p>Consolidate everything under one roof. We handle the EPP codes, registry paperwork and downtime-free cutover — your domain and hosting managed in one client area.</p>
+      <ul>
+        <li>Free transfer assistance from any registrar</li>
+        <li>No downtime during the move</li>
+        <li>Renewal reminders so you never lose a name</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Renewals &amp; Promos</h3>
+      <p>Straightforward renewal pricing — no surprise markup after year one — plus limited-time domain promotions throughout the year.</p>
+      <ul>
+        <li>Same-rate renewals, no intro-pricing traps</li>
+        <li>Seasonal promos on popular extensions</li>
+        <li>Multi-year registration discounts</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOSTING ================= -->
+<section class="cat" id="hosting">
+  <div class="cat-head"><span class="cat-num">02</span><h2>Web Hosting</h2></div>
+  <p class="cat-sub">NVMe storage and LiteSpeed Enterprise on every plan — with unlimited websites, bandwidth, email and MySQL databases. cPanel, Plesk or DirectAdmin.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Shared Web Hosting</h3>
+      <p>Fast, secure cPanel hosting for personal sites and growing businesses. Four plans scale from 35&nbsp;GB to unlimited NVMe storage — all with daily backups, free SSL, free migration and a 30-day money-back guarantee.</p>
+      <ul>
+        <li>Starter Spark — 35 GB NVMe · KSh 215/mo</li>
+        <li>Pro Boost — 100 GB NVMe · KSh 350/mo</li>
+        <li>Elite Power — 280 GB NVMe · KSh 650/mo</li>
+        <li>Infinity Host — Unlimited NVMe + free .com · KSh 750/mo</li>
+      </ul>
+      <span class="price">From KSh 215/mo</span>
+    </div>
+    <div class="card">
+      <h3>WordPress Hosting<span class="tag">Popular</span></h3>
+      <p>Servers tuned specifically for WordPress — LiteSpeed Cache, one-click installs, managed updates, WP Toolkit and 1-click staging. Managed WordPress available if you'd rather we handle it.</p>
+      <ul>
+        <li>LiteSpeed Cache + HTTP/3 for faster pages</li>
+        <li>WP-CLI, staging sites &amp; managed updates</li>
+        <li>Imunify360 malware defense included</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Value Hosting</h3>
+      <p>The most affordable way to get online — billed yearly with the same honest pricing, ideal for simple sites, landing pages and side projects.</p>
+      <span class="price">Best value — billed yearly</span>
+    </div>
+    <div class="card">
+      <h3>E-commerce Hosting</h3>
+      <p>Sell online out of the box — WooCommerce, PrestaShop or OpenCart on hosting tuned for checkouts, with free SSL and daily backups so a bad update never costs you a sale.</p>
+      <ul>
+        <li>Free M-Pesa integration support</li>
+        <li>LiteSpeed caching for fast product pages</li>
+        <li>CloudLinux + CageFS account isolation</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Moodle Hosting</h3>
+      <p>eLearning hosting that's Moodle-ready — right-sized PHP limits, cron support and databases configured for schools, colleges and corporate training portals.</p>
+      <ul>
+        <li>Ideal with .ac.ke domains for schools</li>
+        <li>Daily backups &amp; free SSL included</li>
+        <li>Scales to cloud/VPS as enrolment grows</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Cloud Hosting</h3>
+      <p>Scalable cloud infrastructure that flexes with your traffic — resources grow with demand instead of forcing a server move mid-campaign.</p>
+      <ul>
+        <li>Burst-friendly for traffic spikes</li>
+        <li>Upgrade path to VPS &amp; dedicated</li>
+        <li>99.9% uptime commitment</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESELLER ================= -->
+<section class="cat" id="reseller">
+  <div class="cat-head"><span class="cat-num">03</span><h2>Reseller Hosting</h2></div>
+  <p class="cat-sub">Start your own hosting business on our infrastructure — white-label, WHM-managed, your brand on everything.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Reseller Hosting</h3>
+      <p>Sell hosting under your own brand. WHM + cPanel, private nameservers, white-label client areas — you set the packages and prices, we run the servers.</p>
+      <ul>
+        <li>Create unlimited cPanel accounts</li>
+        <li>White-label — your brand, your prices</li>
+        <li>Free SSL for every hosted account</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Master Reseller Hosting<span class="tag">Popular</span></h3>
+      <p>Create and sell <em>reseller</em> accounts, not just cPanel logins — one level up for agencies and entrepreneurs building a hosting brand.</p>
+      <ul>
+        <li>Sell both cPanel &amp; WHM reseller accounts</li>
+        <li>WHM-managed, fully white-label</li>
+        <li>Perfect for web design agencies</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Alpha Reseller Hosting</h3>
+      <p>The top tier — sell master resellers, who can sell resellers, who can sell hosting. Maximum leverage on Asushost infrastructure.</p>
+      <ul>
+        <li>Three levels of resale beneath you</li>
+        <li>Enterprise-grade NVMe + LiteSpeed</li>
+        <li>Priority support for your operation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVERS ================= -->
+<section class="cat" id="servers">
+  <div class="cat-head"><span class="cat-num">04</span><h2>VPS &amp; Dedicated Servers</h2></div>
+  <p class="cat-sub">Guaranteed resources and root access when shared hosting isn't enough — managed or unmanaged.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Linux VPS Servers</h3>
+      <p>Dedicated CPU, RAM and NVMe storage with full root access — for apps, APIs, busy sites and workloads that have outgrown shared hosting.</p>
+      <ul>
+        <li>Root access, your choice of Linux distro</li>
+        <li>Guaranteed resources — no noisy neighbours</li>
+        <li>Optional managed setup &amp; monitoring</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Windows VPS</h3>
+      <p>Licensed Windows Server VPS for .NET apps, MSSQL, Remote Desktop workflows and Windows-only business software.</p>
+      <ul>
+        <li>Genuine Windows Server licensing</li>
+        <li>RDP access from anywhere</li>
+        <li>NVMe storage for snappy remote sessions</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Dedicated Servers<span class="tag">Powerful</span></h3>
+      <p>Entire machines for high-traffic sites and mission-critical workloads — maximum power, control and isolation.</p>
+      <ul>
+        <li>Full hardware — no virtualisation sharing</li>
+        <li>Custom configs to your spec</li>
+        <li>Managed options with SLA-backed uptime</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EMAIL ================= -->
+<section class="cat" id="email">
+  <div class="cat-head"><span class="cat-num">05</span><h2>Business Email</h2></div>
+  <p class="cat-sub">you@yourcompany.co.ke — because customers trust branded email more than a free Gmail address.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Business Email</h3>
+      <p>Professional mailboxes on your domain with webmail (Roundcube), IMAP/POP3 for any mail app, spam filtering and generous storage — included free with every hosting plan.</p>
+      <ul>
+        <li>Unlimited accounts on hosting plans</li>
+        <li>Webmail + mobile/desktop client support</li>
+        <li>SPF, DKIM &amp; spam filtering configured</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Titan Business Email</h3>
+      <p>Premium business email by Titan — a modern interface, calendar, contacts and reliable delivery for teams that live in their inbox.</p>
+      <ul>
+        <li>Clean, fast webmail &amp; mobile apps</li>
+        <li>Built-in calendar &amp; contacts</li>
+        <li>Higher deliverability &amp; storage</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Google Workspace</h3>
+      <p>Gmail on your domain plus Drive, Meet, Docs, Sheets and Forms — the full Google productivity suite, set up and billed locally by Asushost.</p>
+      <ul>
+        <li>Full setup: MX records, verification, migration</li>
+        <li>Local billing in KSh — M-Pesa accepted</li>
+        <li>Enterprise email tiers for larger organisations</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECURITY ================= -->
+<section class="cat" id="security">
+  <div class="cat-head"><span class="cat-num">06</span><h2>Security &amp; Backup</h2></div>
+  <p class="cat-sub">Layered protection — free on every plan, enterprise-grade when you need it.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>SSL Certificates</h3>
+      <p>Free SSL on every hosted domain, plus premium certificates (OV/EV, wildcard) for organisations that need validated identity.</p>
+      <ul>
+        <li>Free auto-SSL on all hosting</li>
+        <li>Premium OV/EV &amp; wildcard options</li>
+        <li>HTTPS enforced — better SEO &amp; trust</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>SiteLock &amp; Malware Removal</h3>
+      <p>Daily malware scanning, automatic removal and vulnerability patching — plus one-off cleanup for already-infected sites.</p>
+      <ul>
+        <li>Imunify360 defense on every server</li>
+        <li>Hacked-site cleanup service</li>
+        <li>WAF &amp; DDoS protection included</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>CodeGuard &amp; Acronis Backup</h3>
+      <p>Automatic website backups with one-click restore (CodeGuard, JetBackup) and enterprise cyber protection with Acronis for servers and endpoints.</p>
+      <ul>
+        <li>Free daily backups on all hosting</li>
+        <li>JetBackup self-serve restores</li>
+        <li>Acronis disaster recovery for enterprises</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOFTWARE ================= -->
+<section class="cat" id="software">
+  <div class="cat-head"><span class="cat-num">07</span><h2>Software &amp; Business Automation</h2></div>
+  <p class="cat-sub">Custom-built systems that run your business — not just your website.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Custom Software Development</h3>
+      <p>Web applications and internal tools built for your exact workflow — from quote to deployment and ongoing maintenance.</p>
+      <ul>
+        <li>Laravel/PHP, APIs &amp; integrations</li>
+        <li>Requirement workshops &amp; documentation</li>
+        <li>Hosted and maintained on our infrastructure</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>M-Pesa &amp; Payment Integration</h3>
+      <p>Daraja API integration done properly — STK Push, C2B, B2C, transaction callbacks and reconciliation, plus card payment gateways.</p>
+      <ul>
+        <li>M-Pesa STK Push, C2B &amp; B2C</li>
+        <li>Card gateways — Visa/Mastercard, PayPal</li>
+        <li>E-commerce &amp; billing system integration</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>CRM · ERP · POS</h3>
+      <p>Customer-relationship management to automate sales, ERP systems to run the whole business, and point-of-sale for shops &amp; restaurants.</p>
+      <ul>
+        <li>CRM — leads, pipelines, follow-ups</li>
+        <li>ERP — finance, stock, HR in one system</li>
+        <li>POS — retail &amp; hospitality ready</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Mobile App Development</h3>
+      <p>Flutter cross-platform apps plus native Android and iOS — designed, built and published, with backends hosted on our servers.</p>
+      <ul>
+        <li>Flutter — one codebase, both stores</li>
+        <li>Native Android &amp; iOS development</li>
+        <li>API &amp; backend included</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Website Design</h3>
+      <p>Fast, modern, conversion-focused websites designed by our team — including a "website in a day" service when you need to move fast.</p>
+      <ul>
+        <li>Business sites, landing pages, stores</li>
+        <li>Website-in-a-day rapid service</li>
+        <li>Free AI website builder on all plans</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Design &amp; Digital Marketing</h3>
+      <p>Logo design, graphic design and UI/UX — then SEO, Google Ads and social media marketing to bring the traffic.</p>
+      <ul>
+        <li>Brand identity: logos &amp; graphics</li>
+        <li>SEO services &amp; Google Ads management</li>
+        <li>Social media marketing campaigns</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= IT SERVICES ================= -->
+<section class="cat" id="it">
+  <div class="cat-head"><span class="cat-num">08</span><h2>IT &amp; Server Services</h2></div>
+  <p class="cat-sub">The engineering team behind our own 22-server fleet — available for yours.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Server Management</h3>
+      <p>Setup, hardening, monitoring and fixes for your servers — cPanel, Plesk, DirectAdmin or bare metal. We run fleets; yours is easy.</p>
+      <ul>
+        <li>Initial setup &amp; security hardening</li>
+        <li>24/7 monitoring &amp; incident response</li>
+        <li>Migrations between providers</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>DevOps &amp; Docker</h3>
+      <p>Deployment pipelines, containerisation and infrastructure-as-code — plus server monitoring with real alerting, not just dashboards.</p>
+      <ul>
+        <li>Docker &amp; container orchestration</li>
+        <li>CI/CD pipelines &amp; automation</li>
+        <li>Uptime &amp; performance monitoring</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>WHMCS Services</h3>
+      <p>Deep WHMCS expertise — installation, configuration, custom modules, payment gateways and automation for hosting businesses.</p>
+      <ul>
+        <li>WHMCS setup &amp; customisation</li>
+        <li>Custom module &amp; gateway development</li>
+        <li>Billing automation &amp; migrations</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>IT Support &amp; Consulting</h3>
+      <p>Ongoing technical support for your business, network setup for offices, and honest IT consulting — in plain language.</p>
+      <ul>
+        <li>Retainer &amp; on-demand support plans</li>
+        <li>Office network setup &amp; Wi-Fi</li>
+        <li>Technology consulting &amp; audits</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INDUSTRIES ================= -->
+<section class="cat" id="industries">
+  <div class="cat-head"><span class="cat-num">09</span><h2>Solutions by Industry</h2></div>
+  <p class="cat-sub">Pre-packaged stacks for the organisations we serve most — the right domain, hosting, email and integrations, first time.</p>
+  <div class="industries">
+    <div class="ind"><b>Schools &amp; Education</b><span>.ac.ke domains, Moodle hosting, school websites &amp; branded email</span></div>
+    <div class="ind"><b>SACCOs &amp; Cooperatives</b><span>Member portals, statements &amp; M-Pesa integration</span></div>
+    <div class="ind"><b>NGOs &amp; Charities</b><span>.or.ke domains, donation pages &amp; grant-ready reporting tools</span></div>
+    <div class="ind"><b>Hospitals &amp; Clinics</b><span>Appointment booking &amp; patient-privacy-conscious hosting</span></div>
+    <div class="ind"><b>Tours &amp; Travel</b><span>Safari websites, booking engines &amp; enquiry management</span></div>
+    <div class="ind"><b>Agribusiness</b><span>Farm &amp; co-op systems with M-Pesa collection</span></div>
+    <div class="ind"><b>Logistics &amp; Transport</b><span>Quote systems, tracking pages &amp; fleet portals</span></div>
+    <div class="ind"><b>Churches</b><span>Websites, streaming support &amp; member communication</span></div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<div class="cta">
+  <h2>Ready to get online — or get serious?</h2>
+  <p>Most accounts activate instantly. Talk to a real engineer in Nairobi or Thika — by ticket, email, phone or WhatsApp, any hour of the day.</p>
+  <div class="btns">
+    <a class="btn btn-p" href="https://asushost.co.ke/">View Hosting Plans</a>
+    <a class="btn btn-s" href="https://asushost.co.ke/">Talk to an Expert</a>
+    <a class="btn btn-s" href="https://asushost.co.ke/">WhatsApp Us</a>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Asushost Limited</b> · Westside Towers, Lower Kabete Rd, Westlands, Nairobi &amp; Thika Town, Kenya<br>
+    Fast, secure web hosting in Kenya since 2016 · 5.0★ on Google (69+ reviews) · <a href="https://asushost.co.ke/">asushost.co.ke</a>
+  </div>
+</footer>
+
+</body>
+</html>
